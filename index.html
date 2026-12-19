@@ -114,7 +114,7 @@ section{padding:40px 0}.sh h2{font-size:30px}
 .modal{align-items:flex-end;padding:0}.mb{border-radius:24px 24px 0 0;max-height:92vh;padding-bottom:env(safe-area-inset-bottom,0px)}.mb img{min-height:0;height:260px}.mb .r{padding:22px 18px 24px}.mx{top:10px}
 .wa{padding:11px 16px;font-size:14px}
 }
-.gal{position:relative;height:100%}.th{position:absolute;bottom:12px;inset-inline:12px;display:flex;gap:8px;justify-content:center}.th button{border:2px solid #fff;border-radius:12px;padding:0;background:none;overflow:hidden;width:60px;height:60px}.mb .th img{min-height:0;height:100%;width:100%}</style>
+.gal{position:relative;height:100%}.th{position:absolute;bottom:12px;inset-inline:12px;display:flex;gap:8px;justify-content:center}.th button{border:2px solid #fff;border-radius:12px;padding:0;background:none;overflow:hidden;width:60px;height:60px}.mb .th img{min-height:0;height:100%;width:100%}.wa{background:none;padding:0;box-shadow:none;display:flex;gap:8px;align-items:center}.wa a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;padding:0 18px;box-shadow:0 8px 24px rgba(0,0,0,.3)}.wa .w1{background:#1fa855}.wa .w2{background:linear-gradient(45deg,#f09433,#dc2743 55%,#bc1888)}.wa .w3{background:#1877f2}@media (max-width:600px){.wa a{height:42px;padding:0 13px;font-size:13px}.wa{gap:6px}}</style>
 </head>
 <body>
 <div class="ann"><span>متاح التوصيل لجميع مناطق القاهرة والجيزة &nbsp;✦&nbsp; مواعيد العمل من 11 صباحاً حتى 11 مساءً &nbsp;✦&nbsp; 3 شارع صلاح الدين، مصر الجديدة &nbsp;✦&nbsp; كل مناسبة تستاهل ورد يشبهها</span></div>
@@ -188,7 +188,7 @@ section{padding:40px 0}.sh h2{font-size:30px}
 </div></footer>
 
 <button class="cbar" id="cbar"><span id="cbn"></span><b>عرض السلة</b><span id="cbt"></span></button>
-<a class="wa" id="fab" target="_blank" rel="noopener">واتساب</a>
+<div class="wa" id="fab"><a class="w1" id="fabwa" target="_blank" rel="noopener">واتساب</a><a class="w2" href="https://www.instagram.com/misk.fwd/" target="_blank" rel="noopener">انستجرام</a><a class="w3" href="https://www.facebook.com/MISK.23/" target="_blank" rel="noopener">فيسبوك</a></div>
 <div class="ov" id="ov"></div>
 <aside class="drawer" id="drawer" aria-label="السلة">
  <div class="dh"><h2 class="disp">سلتك</h2><button class="x" id="closeCart" aria-label="إغلاق">×</button></div>
@@ -244,7 +244,7 @@ const $=s=>document.querySelector(s),money=n=>n?n.toLocaleString("en-US")+" "+CF
 const wa=t=>"https://wa.me/"+CFG.wa+(t?"?text="+encodeURIComponent(t):"");
 const esc=s=>(s||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
 document.querySelectorAll("[data-logo]").forEach(i=>i.src=LOGO);$("#heroimg").src=IMG[3];$("#customimg").src=IMG[6];
-$("#customwa").href=wa("أهلاً مسك، عايز أطلب بوكيه زي الصورة دي (هبعتلك الصورة)");$("#fab").href=wa("أهلاً مسك");$("#fwa").href=wa("");
+$("#customwa").href=wa("أهلاً مسك، عايز أطلب بوكيه زي الصورة دي (هبعتلك الصورة)");$("#fabwa").href=wa("أهلاً مسك");$("#fwa").href=wa("");
 let cat="الكل",cart=[],vi={},info={name:"",phone:"",addr:"",date:"",card:"",cardOn:false,rib:"",ribOn:false,note:""};
 try{cart=JSON.parse(localStorage.getItem("misk-cart")||"[]")}catch(e){}
 const save=()=>{try{localStorage.setItem("misk-cart",JSON.stringify(cart))}catch(e){}};
